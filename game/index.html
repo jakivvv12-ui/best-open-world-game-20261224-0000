@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Vale — Parcel Courier of the Open Vale</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1d2b1f; display: grid; place-items: center; font-family: system-ui, sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,.5); cursor: crosshair; }
+  p { color: #cfe6c3; text-align: center; margin: 10px 0 0; font-size: 15px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="cv" width="1280" height="720"></canvas>
+  <p><strong>Emberfall Vale</strong> — carry parcels across one open valley: Ember Market → Gale Windmill → Moss Shrine → Beacon Rock → Lantern Harbor → Highwatch Keep. WASD/arrows move, Shift sprint, E drive the cart, click sets a waypoint, M opens the route map.</p>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
